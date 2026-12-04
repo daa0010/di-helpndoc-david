@@ -18,5 +18,11 @@ Borrar un socio:
 1. Pulsa el botón Borrar socio en la parte inferior del formulario, o ve a Editar → Borrar socio (Ctrl+D). También puedes hacer clic derecho sobre la fila para usar el menú contextual de la tabla.
 1. Confirma la acción en el aviso de seguridad para eliminarlo definitivamente.
 
+&nbsp;
+
+&nbsp;
+
+![Image](<lib/menu\_borrado.png>)
+
 ***
 _Creado con el Personal Edition de HelpNDoc: [Generador de documentación y EBooks gratuito](<https://www.helpndoc.com/es/>)_

@@ -19,5 +19,11 @@ Primer recorrido recomendado:
 * Haz clic sobre cualquier fila de la tabla para comprobar cómo sus datos se cargan automáticamente en el formulario izquierdo.
 * Pulsa Nuevo en la barra de herramientas para limpiar el formulario y dejarlo preparado para añadir un socio desde cero.
 
+&nbsp;
+
+&nbsp;
+
+![Image](<lib/principal.png>)
+
 ***
 _Creado con el Personal Edition de HelpNDoc: [Crear fácilmente documentos PDF de ayuda](<https://www.helpndoc.com/es/descubrir-funciones/>)_

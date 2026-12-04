@@ -4,12 +4,18 @@ Mensajes de validación:
 
 &nbsp;
 
-Si introduces un dato incorrecto (por ejemplo, un IBAN que no empiece por ES o no tenga exactamente 24 caracteres sin espacios), la aplicación bloquea el guardado y muestra un aviso en pantalla:
+Si hay algún un dato incorrecto (por ejemplo, dejar el IBAN vacío), la aplicación bloquea el guardado y muestra un aviso en pantalla:
 
 &nbsp;
 
 1. Lee el mensaje para identificar el campo que ha fallado.
 1. Pulsa Corregir datos para volver al formulario y arreglar el error, o pulsa Descartar cambios para anular la operación.
+
+&nbsp;
+
+&nbsp;
+
+![Image](<lib/error\_iban.png>)
 
 &nbsp;
 

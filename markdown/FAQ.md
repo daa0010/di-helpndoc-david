@@ -4,7 +4,7 @@
 
 &nbsp;
 
-Ocurre cuando falta algún dato obligatorio o el formato del IBAN no es válido. Comprueba que el IBAN empieza por ES y tiene exactamente 24 caracteres sin espacios. Pulsa Corregir datos en el aviso para editar el campo y vuelve a pulsar Guardar socio.
+Ocurre cuando falta algún dato obligatorio. Pulsa Corregir datos en [el aviso](<AtajosYErrores.md>) para editar el campo y vuelve a pulsar Guardar socio.
 
 &nbsp;
 
@@ -12,7 +12,7 @@ Ocurre cuando falta algún dato obligatorio o el formato del IBAN no es válido.
 
 &nbsp;
 
-Si haces clic en una fila del Listado de socios registrados, sus datos se cargan en el formulario izquierdo para editarlos. Si quieres dar de alta a una persona nueva desde cero, pulsa primero 📄 Nuevo en la barra de herramientas (o Limpiar datos) para vaciar todos los campos.
+Si haces clic en una fila del Listado de socios registrados, sus datos se cargan en el formulario izquierdo para [editarlos](<GestionSocios.md>). Si quieres [dar de alta a una persona nueva](<Altadeunnuevosocio.md>) desde cero, pulsa primero Nuevo en la barra de herramientas (o Limpiar datos) para vaciar todos los campos.
 
 &nbsp;
 
@@ -28,7 +28,7 @@ Todos los registros se almacenan automáticamente en una base de datos local en 
 
 &nbsp;
 
-No. Al pulsar Borrar socio (o Ctrl+D) aparece un diálogo de confirmación precisamente para evitar eliminaciones accidentales. Una vez confirmado, el registro se borra de forma permanente y tendrás que darlo de alta de nuevo si lo necesitas.
+No. Al pulsar [Borrar socio](<GestionSocios.md>) (o [Ctrl+D](<AtajosYErrores.md>)) aparece un diálogo de confirmación precisamente para evitar eliminaciones accidentales. Una vez confirmado, el registro se borra de forma permanente y tendrás que darlo de alta de nuevo si lo necesitas.
 
 ***
 _Creado con el Personal Edition de HelpNDoc: [Generador de documentación PDF gratuito](<https://www.helpndoc.com/es/>)_
