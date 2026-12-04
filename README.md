@@ -1,6 +1,6 @@
 # Manual de ayuda de GymFit Manager
 
-**Alumno/a:** David Alonso Aguilar  
+**Alumno:** David Alonso Aguilar  
 **Usuario de GitHub:** daa0010  
 **Módulo:** Desarrollo de Interfaces · 2º DAM
 
